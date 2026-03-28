@@ -1,0 +1,27 @@
+# Assignment brief
+DSAI4103_Project_Description_Winter_2026 (3).pdf
+
+# Redundant files
+Power BI Dahboard Link.docx
+Power BI Dahboard Link.pdf
+
+# Presentation and Power BI (submitted separately via D2L)
+*.pptx
+*.pbix
+
+# Large CSVs (included via data.zip instead)
+online_retail_II.csv
+cleaned_online_retail.csv
+
+# Checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+
+# Temp Office files
+~$*
+
+# Python
+__pycache__/
+*.pyc
